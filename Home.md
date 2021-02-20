@@ -1,1 +1,1 @@
-# Initial Proposal
+# [Initial Proposal](https://github.com/JoseMiralles/VR-Shooter/wiki/Initial-Proposal)
